@@ -1,0 +1,10 @@
+{
+  "name": "rollout-brief-demo-service",
+  "version": "2.4.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test:unit": "node --test tests/unit.test.mjs",
+    "test:integration-postgres": "node --test tests/integration_postgres.test.mjs"
+  }
+}
